@@ -28,4 +28,9 @@ Such as the frog was stuck in jump animation when idle, running and so. It would
 A Main menu was made. It is simple and barebones but when the play button is clicked, it starts the game.
 
 
+Playtesting:
+
+
+
+
 Pictures:-------- https://ibb.co/5GvfjwW -------------- https://ibb.co/ncNp6R5 ------------- https://ibb.co/HPfZ135 -------------- https://ibb.co/9ynvB4V
