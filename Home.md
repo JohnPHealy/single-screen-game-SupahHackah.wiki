@@ -25,5 +25,7 @@ Then after fixing this issue, I decided to make use of the character animations 
 Once again the character controls had to be remade in order to implement the character animations, their parameters in order to make the animations work and then to implement  the double jump , wall jump and their animations.  Most of the time was used to make the animations work in their order and to change the variables in order to fix the animations.
 Such as the frog was stuck in jump animation when idle, running and so. It would double jump but would not idle or run due to the variables being put wrong in the animator and in the character controlled script.
 
+A Main menu was made. It is simple and barebones but when the play button is clicked, it starts the game.
+
 
 Pictures:-------- https://ibb.co/5GvfjwW -------------- https://ibb.co/ncNp6R5 ------------- https://ibb.co/HPfZ135 -------------- https://ibb.co/9ynvB4V
