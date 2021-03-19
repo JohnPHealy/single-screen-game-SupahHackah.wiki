@@ -26,3 +26,8 @@ Once again the character controls had to be remade in order to implement the cha
 Such as the frog was stuck in jump animation when idle, running and so. It would double jump but would not idle or run due to the variables being put wrong in the animator and in the character controlled script.
 
 
+Pictures:
+https://ibb.co/5GvfjwW
+https://ibb.co/ncNp6R5
+https://ibb.co/HPfZ135
+https://ibb.co/9ynvB4V
