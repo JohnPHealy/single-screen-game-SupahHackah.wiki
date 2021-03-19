@@ -27,9 +27,14 @@ Such as the frog was stuck in jump animation when idle, running and so. It would
 
 A Main menu was made. It is simple and barebones but when the play button is clicked, it starts the game.
 
+Tried to implement a camera to show the whole level but could not find appropriate method to implement a way to make it work independently of the player camera, so it was scraped.
+
 
 Playtesting:
-
+I was told that the frog was moving too quick and jumping infinitely. That was fixed.
+The frog upon falling down the level does not respawn. Unfortunately I didnt not make a fix for this yet.
+Camera would not follow the player fully. That was fixed.
+The frog would get stuck in the walls due to its speed and gravity. that was fixed.
 
 
 
